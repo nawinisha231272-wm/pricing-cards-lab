@@ -1,12 +1,10 @@
 # Pricing Cards Lab
 
-Pricing Cards Lab is a small front-end research project built with Next.js, React, TypeScript, Tailwind CSS v4, and Framer Motion. It explores dark, experimental pricing cards for a fictional fintech product and packages them inside a complete single-page marketing experience.
+Pricing Cards Lab is a small front-end research project built with Next.js, React, TypeScript, Tailwind CSS v4, and Framer Motion.
 
 ## Scope
 
-- One standalone landing page with a hero, pricing section, comparison matrix, supporting research sections, FAQ, and final CTA.
-- Front-end only. There is no backend, auth flow, analytics, CMS, or deployment setup in this repo.
-- All content is mock content intended for design and UX exploration.
+
 
 ## Prerequisites
 
