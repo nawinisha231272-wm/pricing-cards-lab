@@ -20,8 +20,9 @@ export function PricingCard({
       className={cn(
         "relative h-full overflow-hidden rounded-[2rem] border p-6 sm:p-7",
         isFeatured
-          ? "border-[rgba(75,225,255,0.45)] bg-[linear-gradient(180deg,rgba(12,19,28,0.98),rgba(8,13,20,0.96))] shadow-[0_40px_120px_-50px_rgba(75,225,255,0.6)]"
-          : "border-[var(--border-soft)] bg-[linear-gradient(180deg,rgba(8,13,20,0.94),rgba(6,9,14,0.92))] shadow-[0_24px_90px_-60px_rgba(0,0,0,0.9)]",
+          ?"border-black-400 bg-grey shadow-lg"
+          : "border-black-200 bg-grey shadow-md"
+
       )}
     >
       <div
@@ -36,7 +37,7 @@ export function PricingCard({
 
       <div className="relative flex h-full flex-col">
         <div className="flex flex-wrap items-center gap-3">
-          <span className="rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.03)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--accent-lime)]">
+          <span className="rounded-full border border-[var(--border-strong)] bg-black-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--accent-lime)]">
             {tier.eyebrow}
           </span>
           {tier.badge ? (
@@ -58,7 +59,7 @@ export function PricingCard({
           </p>
         </div>
 
-        <div className="mt-8 grid gap-3 rounded-[1.5rem] border border-[var(--border-strong)] bg-[rgba(255,255,255,0.03)] p-5">
+        <div className="mt-8 grid gap-3 rounded-[1.5rem] border border-[var(--border-strong)] bg-gray-100 p-5">
           <div className="flex items-end gap-3">
             <span className="font-display text-5xl tracking-[-0.08em] text-[var(--text-strong)]">
               {currentPrice.amount}
@@ -77,7 +78,7 @@ export function PricingCard({
           {tier.metrics.map((metric) => (
             <div
               key={metric.label}
-              className="rounded-[1.25rem] border border-[var(--border-soft)] bg-[rgba(255,255,255,0.02)] px-4 py-3"
+              className="rounded-[1.25rem] border border-[var(--border-soft)] bg-gray-100 px-4 py-3"
             >
               <p className="text-[11px] uppercase tracking-[0.22em] text-[var(--text-subtle)]">
                 {metric.label}
@@ -96,7 +97,7 @@ export function PricingCard({
                 aria-hidden="true"
                 className={cn(
                   "mt-2 h-2.5 w-2.5 rounded-full",
-                  isFeatured ? "bg-[var(--accent-cyan)]" : "bg-[var(--accent-lime)]",
+                  isFeatured ? "bg-indigo-500" : "bg-indigo-500",
                 )}
               />
               <span>{feature}</span>
@@ -110,8 +111,9 @@ export function PricingCard({
             className={cn(
               "inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold tracking-[0.02em] transition duration-200",
               isFeatured
-                ? "bg-[linear-gradient(135deg,rgba(75,225,255,0.92),rgba(199,255,77,0.92))] text-slate-950 hover:brightness-105"
-                : "border border-[var(--border-strong)] bg-[rgba(255,255,255,0.04)] text-[var(--text-strong)] hover:bg-[rgba(255,255,255,0.08)]",
+                ? "bg-gradient-to-r from-[#D4AF37] to-blue-500 hover:from-[#C19A2B] hover:to-yellow-600 shadow-lg"
+                : "bg-gradient-to-r from-indigo-500 via-blue-500 to-[#D4AF37] hover:from-indigo-600 hover:via-blue-600 hover:to-[#C19A2B]"
+
             )}
           >
             {tier.ctaLabel}

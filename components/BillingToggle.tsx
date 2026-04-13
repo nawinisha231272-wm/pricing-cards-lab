@@ -13,7 +13,7 @@ const billingOptions: BillingPeriod[] = ["monthly", "annual"];
 export function BillingToggle({ value, onChange }: BillingToggleProps) {
   return (
     <div
-      className="inline-flex rounded-full border border-[var(--border-strong)] bg-[rgba(8,13,20,0.92)] p-1 shadow-[0_18px_40px_-30px_rgba(0,0,0,0.85)]"
+      className="inline-flex rounded-full border border-[var(--border-strong)] bg-bg-white border border-gray-200 shadow-md p-1 shadow-[0_18px_40px_-30px_rgba(0,0,0,0.85)]"
       role="group"
       aria-label="Billing period"
     >
@@ -29,8 +29,8 @@ export function BillingToggle({ value, onChange }: BillingToggleProps) {
             className={cn(
               "rounded-full px-4 py-2 text-sm font-semibold capitalize tracking-[0.02em] transition duration-200",
               active
-                ? "bg-[linear-gradient(135deg,rgba(75,225,255,0.18),rgba(199,255,77,0.18))] text-[var(--text-strong)] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
-                : "text-[var(--text-muted)] hover:text-[var(--text-strong)]",
+                ? "bg- text-black hover:bg-[#C19A2B]"
+                : "bg-gradient-to-r from-indigo-500 to-blue-500 text-white"
             )}
           >
             {option}

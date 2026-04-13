@@ -34,7 +34,7 @@ export function PricingLandingPage() {
         <header className="flex items-center justify-between gap-4">
           <Link
             href="#top"
-            className="inline-flex items-center gap-3 rounded-full border border-[var(--border-strong)] bg-[rgba(8,13,20,0.78)] px-4 py-2 text-sm font-semibold tracking-[0.12em] text-[var(--text-strong)] backdrop-blur"
+            className="inline-flex items-center gap-3 rounded-full border border-[var(--border-strong)] bg-gradient-to-r from-indigo-500 via-blue-500 to-[#D4AF37] text-white px-5 py-3 rounded-full text-[var(--text-strong)] backdrop-blur"
           >
             <span className="inline-flex h-2.5 w-2.5 rounded-full bg-[var(--accent-cyan)]" />
             Pricing Cards Lab
@@ -57,7 +57,7 @@ export function PricingLandingPage() {
 
           <Link
             href="#pricing"
-            className="inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.04)] px-4 py-2 text-sm font-semibold text-[var(--text-strong)] transition duration-200 hover:bg-[rgba(255,255,255,0.08)]"
+            className="inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[#D4AF37] text-white px-5 py-3 rounded-full hover:bg-gray-100 px-4 py-2 text-sm font-semibold text-[var(--text-strong)] transition duration-200 hover:bg-[rgba(255,255,255,0.08)]"
           >
             Review plans
           </Link>
@@ -69,7 +69,7 @@ export function PricingLandingPage() {
         >
           <Reveal className="space-y-8">
             <div className="space-y-5">
-              <span className="inline-flex rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.03)] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.28em] text-[var(--accent-lime)]">
+              <span className="inline-flex rounded-full border border-[var(--border-strong)] bg-gray-100 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.28em] text-[var(--accent-lime)]">
                 Front-end pricing research
               </span>
               <h1 className="max-w-4xl font-display text-5xl tracking-[-0.08em] text-[var(--text-strong)] sm:text-6xl lg:text-7xl">
@@ -84,13 +84,13 @@ export function PricingLandingPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="#pricing"
-                className="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,rgba(75,225,255,0.92),rgba(199,255,77,0.92))] px-6 py-3 text-sm font-semibold text-slate-950 transition duration-200 hover:brightness-105"
+                className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-indigo-500 to-blue-500 text-white hover:from-indigo-600 hover:to-blue-600 px-6 py-3 text-sm font-semibold text-slate-950 transition duration-200 hover:brightness-105"
               >
                 Inspect pricing cards
               </Link>
               <Link
                 href="#comparison"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.04)] px-6 py-3 text-sm font-semibold text-[var(--text-strong)] transition duration-200 hover:bg-[rgba(255,255,255,0.08)]"
+                className="inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white bg-gradient-to-r from-indigo-500 via-blue-500 to-[#D4AF37] hover:from-indigo-600 hover:via-blue-600 hover:to-[#C19A2B] transition duration-200"
               >
                 See comparison matrix
               </Link>
@@ -101,7 +101,7 @@ export function PricingLandingPage() {
                 <Reveal
                   key={stat.label}
                   delay={0.08 + index * 0.06}
-                  className="rounded-[1.6rem] border border-[var(--border-soft)] bg-[rgba(9,14,22,0.9)] px-5 py-4 shadow-[0_24px_80px_-60px_rgba(0,0,0,0.9)]"
+                  className="rounded-[1.6rem] border border-[var(--border-soft)] bg-white px-5 py-4 shadow-md"
                 >
                   <p className="text-[11px] uppercase tracking-[0.24em] text-[var(--text-subtle)]">
                     {stat.label}
@@ -116,7 +116,7 @@ export function PricingLandingPage() {
           </Reveal>
 
           <Reveal delay={0.12}>
-            <div className="relative rounded-[2.25rem] border border-[var(--border-strong)] bg-[linear-gradient(180deg,rgba(12,19,28,0.98),rgba(6,9,14,0.94))] p-6 shadow-[0_40px_120px_-55px_rgba(0,0,0,1)] sm:p-7">
+            <div className="relative rounded-[2.25rem] border border-[var(--border-strong)] bg-white p-6 shadow-[0_40px_120px_-55px_rgba(0,0,0,1)] sm:p-7">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-x-10 top-0 h-32 bg-[radial-gradient(circle_at_top,rgba(75,225,255,0.2),transparent_66%)] blur-3xl"
@@ -130,7 +130,7 @@ export function PricingLandingPage() {
                     A pricing page that feels like live market software.
                   </h2>
                 </div>
-                <span className="rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.03)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--text-subtle)]">
+                <span className="rounded-full border border-[var(--border-strong)] bg-gray-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--text-subtle)]">
                   Mock data only
                 </span>
               </div>
@@ -166,10 +166,10 @@ export function PricingLandingPage() {
                       {item.label}
                     </p>
                     <p className="mt-3 text-sm text-[var(--text-strong)]">{item.value}</p>
-                    <div className="mt-4 h-2 rounded-full bg-[rgba(255,255,255,0.06)]">
+                    <div className="mt-4 h-2 rounded-full bg-gray-200">
                       <div
                         className={cn(
-                          "h-2 rounded-full bg-[linear-gradient(90deg,rgba(75,225,255,0.95),rgba(199,255,77,0.95))]",
+                          "h-2 rounded-full bg-gradient-to-r from-indigo-500 to-blue-500",
                           item.strength,
                         )}
                       />
@@ -222,11 +222,11 @@ export function PricingLandingPage() {
           </Reveal>
 
           <Reveal delay={0.06}>
-            <div className="overflow-hidden rounded-[2rem] border border-[var(--border-strong)] bg-[linear-gradient(180deg,rgba(10,15,23,0.96),rgba(6,9,14,0.92))] shadow-[0_32px_90px_-55px_rgba(0,0,0,1)]">
+            <div className="overflow-hidden rounded-[2rem] border border-[var(--border-strong)] bg-white border border-gray-200 shadow-md shadow-[0_32px_90px_-55px_rgba(0,0,0,1)]">
               <div className="overflow-x-auto">
                 <table className="min-w-[44rem] w-full border-collapse text-left">
                   <thead>
-                    <tr className="border-b border-[var(--border-soft)]">
+                    <tr className="border-b border-gray-200">
                       <th className="px-5 py-5 text-xs font-semibold uppercase tracking-[0.28em] text-[var(--text-subtle)] sm:px-6">
                         Capability
                       </th>
@@ -255,7 +255,7 @@ export function PricingLandingPage() {
                         </td>
                         {pricingTiers.map((tier) => (
                           <td key={tier.key} className="px-5 py-5 align-top sm:px-6">
-                            <span className="inline-flex rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.03)] px-3 py-1.5 text-sm font-medium text-[var(--text-strong)]">
+                            <span className="inline-flex rounded-full border border-[var(--border-strong)] bg-gray-100 px-3 py-1.5 text-sm font-medium text-[var(--text-strong)]">
                               {row.values[tier.key]}
                             </span>
                           </td>
@@ -281,7 +281,7 @@ export function PricingLandingPage() {
           <div className="grid gap-6 lg:grid-cols-3">
             {valueProps.map((item, index) => (
               <Reveal key={item.title} delay={index * 0.08}>
-                <div className="h-full rounded-[1.75rem] border border-[var(--border-soft)] bg-[rgba(9,14,22,0.9)] p-6 shadow-[0_24px_70px_-55px_rgba(0,0,0,0.95)]">
+                <div className="h-full rounded-[1.75rem] border border-gray-200 bg-white p-6 shadow-md">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[var(--accent-lime)]">
                     Perspective {index + 1}
                   </p>
@@ -297,7 +297,7 @@ export function PricingLandingPage() {
           <div className="grid gap-6 lg:grid-cols-3">
             {workflowSteps.map((step, index) => (
               <Reveal key={step.title} delay={0.1 + index * 0.06}>
-                <div className="rounded-[1.75rem] border border-[var(--border-soft)] bg-[linear-gradient(180deg,rgba(11,17,26,0.95),rgba(8,12,18,0.92))] p-6">
+                <div className="rounded-[1.75rem] border border-[var(--border-soft)] bg-white border border-gray-200 p-6">
                   <p className="text-[11px] uppercase tracking-[0.24em] text-[var(--text-subtle)]">
                     Step 0{index + 1}
                   </p>
@@ -326,7 +326,7 @@ export function PricingLandingPage() {
 
         <section id="final-cta">
           <Reveal>
-            <div className="rounded-[2.5rem] border border-[rgba(75,225,255,0.26)] bg-[linear-gradient(135deg,rgba(10,16,24,0.96),rgba(7,10,16,0.94))] px-6 py-8 shadow-[0_40px_120px_-60px_rgba(75,225,255,0.35)] sm:px-8 sm:py-10">
+            <div className="rounded-[2.5rem] border border-[rgba(75,225,255,0.26)] bg-white border border-gray-200 shadow-lg px-6 py-8 shadow-[0_40px_120px_-60px_rgba(75,225,255,0.35)] sm:px-8 sm:py-10">
               <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
                 <div className="max-w-3xl space-y-4">
                   <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--accent-cyan)]">
@@ -344,13 +344,13 @@ export function PricingLandingPage() {
                 <div className="flex flex-wrap gap-3">
                   <Link
                     href="#pricing"
-                    className="inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,rgba(75,225,255,0.92),rgba(199,255,77,0.92))] px-6 py-3 text-sm font-semibold text-slate-950 transition duration-200 hover:brightness-105"
+                    className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-indigo-500 to-blue-500 text-white px-6 py-3 text-sm font-semibold text-slate-950 transition duration-200 hover:brightness-105"
                   >
                     Revisit pricing
                   </Link>
                   <Link
                     href="#top"
-                    className="inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[rgba(255,255,255,0.04)] px-6 py-3 text-sm font-semibold text-[var(--text-strong)] transition duration-200 hover:bg-[rgba(255,255,255,0.08)]"
+                    className="inline-flex items-center justify-center rounded-full border border-[var(--border-strong)] bg-[#D4AF37] text-white px-5 py-3 rounded-full px-6 py-3 text-sm font-semibold text-[var(--text-strong)] transition duration-200 hover:bg-[rgba(255,255,255,0.08)]"
                   >
                     Back to top
                   </Link>
